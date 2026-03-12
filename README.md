@@ -164,14 +164,6 @@ This model can help banks:
 - Joblib
 
 ---
-
-## 🚀 How to Run the Project
-
-1️⃣ Clone the repository
-
-```bash
-git clone https://github.com/ParthJhanwar449/bank-marketing-deposit-prediction.git
-
 ## 📌 Future Improvements
 
 - Implement advanced ensemble models (**Random Forest / Gradient Boosting**)
@@ -186,3 +178,13 @@ git clone https://github.com/ParthJhanwar449/bank-marketing-deposit-prediction.g
 
 **Parth Jhanwar**  
 Machine Learning & Data Analysis
+
+## 🚀 How to Run the Project
+
+1️⃣ Clone the repository
+
+```bash
+git clone https://github.com/ParthJhanwar449/bank-marketing-deposit-prediction.git
+
+
+
